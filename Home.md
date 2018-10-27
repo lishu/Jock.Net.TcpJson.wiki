@@ -8,6 +8,7 @@ Your need known about `TcpListener` and `TcpClient`, Two Main class `TcpJsonServ
 - `TcpJsonServer` and `TcpJsonClient` all use inner thread, **MUST** can `Start()` after config done. If `TcpJsonClient` is created by `TcpJsonServer`, will auto start after Connected event.
 
 ## Client Base Code Block
+```cs
 // Create a new TcpJsonClient ready connect to a remote port.
 var client = new TcpJsonClient(new System.Net.IPEndPoint(new IPAddress(new byte[] { 127, 0, 0, 1 }), 8013));
 
@@ -21,6 +22,7 @@ client.SendObject("Hello world", ()=>{
    // Send Done, just Stop client
    client.Stop();
 });
+```
 
 ## Server Base Code Block
 
